@@ -1,0 +1,5 @@
+DecisionCriterion,SelectedConfiguration
+Best base-case compromise,Staff-Travel
+Minimum mean regret,Staff-Travel
+Minimum maximum regret,Staff-Travel
+Best worst-case service,Buffered MILP

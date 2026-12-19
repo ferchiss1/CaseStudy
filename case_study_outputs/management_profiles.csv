@@ -1,0 +1,7 @@
+ManagementProfile,StaffWeight,DrivingWeight,ServiceWeight,PreferredConfiguration,BestScore,SecondConfiguration,ScoreGap
+Equal priorities,0.3333333333333333,0.3333333333333333,0.3333333333333333,Staff-Travel,0.24510781940684262,Staff-Service,0.003290475275426863
+Staff priority,0.6,0.2,0.2,Staff-Service,0.14903897680936168,Staff-Travel,0.0040407524287288665
+Driving priority,0.2,0.6,0.2,Staff-Travel,0.30733832329782373,Buffered MILP,0.0017188117686692816
+Service priority,0.2,0.2,0.6,Direct-Staff-Service,0.20353848221883689,Direct-Balanced,0.004294529849780654
+Staff and service,0.4,0.2,0.4,Staff-Service,0.19744268432738432,Direct-Staff-Service,0.01060707608694128
+Service and efficiency,0.2,0.4,0.4,Staff-Travel,0.2911218644912187,Staff-Service,0.006956089127504672

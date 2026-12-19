@@ -1,0 +1,8 @@
+ManagementRequirement,FeasibleConfigurations,SelectedConfiguration,TotalSatisfaction,MeanDailyDriving,MissedVisitRate,MeanDailyOvertime
+At least 93% service,5,Staff-Travel,817.0,19.25666098226425,0.06869240768125628,0.5374540815762614
+At least 93.5% service,3,Direct-Balanced,811.0,20.802747949017135,0.06430868167202572,0.7566153742561593
+Maximum satisfaction and 93% service,2,Staff-Service,819.0,19.588585410475957,0.06750306545066072,0.585115170730643
+Maximum satisfaction and 93.5% service,1,Direct-High-Satisfaction,819.0,21.197564423552894,0.06476126322880103,0.8133025918752023
+"Maximum 20 driving hours, best service",5,Staff-Service,819.0,19.588585410475957,0.06750306545066072,0.585115170730643
+Maximum 0.6 daily overtime hours,5,Staff-Service,819.0,19.588585410475957,0.06750306545066072,0.585115170730643
+At least 94% service,0,None among evaluated candidates,,,,

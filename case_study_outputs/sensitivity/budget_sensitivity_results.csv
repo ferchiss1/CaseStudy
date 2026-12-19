@@ -1,0 +1,4 @@
+Budget,SelectedConfiguration,FeasibleCandidates,OpenOffices,MonthlyRent,TotalSatisfaction,MissedVisitRate,MeanDailyDriving,MeanDailyOvertime,AnnualRentSaving_vs_Recommended
+40000,No validated configuration,0,,,,,,,
+45000,Budget-45000,2,7.0,43084.0,599.0,0.06586942355448318,23.929762524163323,0.9750286373015861,55980.0
+50000,Staff-Travel,10,8.0,47749.0,817.0,0.06768347452403177,19.20221929657739,0.5196965771136742,0.0

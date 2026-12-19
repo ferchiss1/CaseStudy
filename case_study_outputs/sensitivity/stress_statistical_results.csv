@@ -1,0 +1,9 @@
+Experiment,ConfigurationA,ConfigurationB,ServiceImprovement_pp,LowerCI_pp,UpperCI_pp
+Base case,Staff-Travel,Staff-Service,0.06516493774106624,-0.03881814632450519,0.16914802180663768
+Base case,Staff-Travel,Direct-Staff-Service,0.5618274362000035,0.31182654662597203,0.8118283257740351
+Favorable conditions,Staff-Travel,Staff-Service,0.041087849735863824,-0.04643751159036703,0.12861321106209467
+Favorable conditions,Staff-Travel,Direct-Staff-Service,0.1936998630405009,-0.006038174369197473,0.3934379004501993
+Moderate stress,Staff-Travel,Staff-Service,-0.07043042594400781,-0.19034935508902864,0.049488503201013
+Moderate stress,Staff-Travel,Direct-Staff-Service,-0.6082627695164312,-0.8797022684548513,-0.3368232705780109
+Severe stress,Staff-Travel,Staff-Service,-0.6617949169454717,-0.7803177147664353,-0.543272119124508
+Severe stress,Staff-Travel,Direct-Staff-Service,-3.501203263485355,-3.784780760589406,-3.2176257663813037

@@ -1,0 +1,3 @@
+Budget,Configuration,ValidatedFeasibleSolution,SolverStatus,Details
+40000,Budget-40000,False,Requires review,No solution returned by the solver. Status: NotSolved
+45000,Budget-45000,True,Optimal,
